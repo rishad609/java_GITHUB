@@ -11,10 +11,13 @@ public class arrayLecture10{
             number[i]=sc.nextInt();
         }
 
+int x = sc.nextInt(); //findding digit
 
-
-
-
+//output
+for(int i =0; i<number.length;i++){
+    if (x==number[i]){
+    System.out.println(i);}
+}
 
     }
 }
