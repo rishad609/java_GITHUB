@@ -23,17 +23,13 @@ public class twoDArraysLec11{
         }
 int x =sc.nextInt();
 
-
-
         //Outputs
-        for(i=0;i<rows;i++){
-            for
+        for(int i=0;i<rows;i++){
+            for(int j=0;j<cols;j++){
+                System.print(numbers[i][j]);
+            }
+            System.print();
         }
-
-
-
-
-
 
 
         
