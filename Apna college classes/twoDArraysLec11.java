@@ -28,7 +28,7 @@ int x =sc.nextInt();
             for(int j=0;j<cols;j++){
                 System.print(numbers[i][j]);
             }
-            System.print();
+            System.println();
         }
 
 
