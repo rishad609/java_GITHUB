@@ -17,9 +17,18 @@ public class twoDArraysLec11{
         //rows 
         for(int i =0;i<rows; i++){
             //columns
-            
+            for(int j=0;j<cols;j++){
+                numbers[i][j]=sc.nextInt();
+            }
         }
-        
+int x =sc.nextInt();
+
+
+
+        //Outputs
+        for(i=0;i<rows;i++){
+            for
+        }
 
 
 
