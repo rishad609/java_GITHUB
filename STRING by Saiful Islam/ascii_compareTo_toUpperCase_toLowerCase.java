@@ -13,6 +13,7 @@ public class ascii_compareTo_toUpperCase_toLowerCase{
 
 
         //compareTo method
+          //first different charecter নিয়ে কাজ করে
         String Word = "CONET"; //O=79
         String Word1 = "CRONT"; //R=82
 
