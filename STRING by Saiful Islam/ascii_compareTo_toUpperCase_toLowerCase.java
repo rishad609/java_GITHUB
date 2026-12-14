@@ -19,6 +19,10 @@ public class ascii_compareTo_toUpperCase_toLowerCase{
 
         System.out.println(Word.compareTo(Word1));//79-82
 
+        //toLowerCase and toUpperCase
+        String name = "Mr.Rishad";
+        System.out.println(name.toUpperCase());
+
 
 
 
