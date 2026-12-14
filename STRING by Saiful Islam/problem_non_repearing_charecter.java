@@ -18,20 +18,13 @@ for(int i=0;i<input.length();i++){
         if (i!=j && input.charAt(j)==current){
             isRepeating=true;
             break;
-
-        }
+        }}
      if (!isRepeating){
         result=current;
-        break;
-
-     }   
-    
-System.err.println(result);
-
+        break;   
     }
 }
-
-
-}
+System.out.println(result);
+sc.close();
     
-}
+}}
