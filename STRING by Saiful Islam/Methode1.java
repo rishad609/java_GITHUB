@@ -1,9 +1,5 @@
 /* A Methode is a block of code that performs a specific task  */
 
-
-
-
-import java.util.*;
 public class Methode1{
     public static void main (String[]args){
         String name ="David off";
