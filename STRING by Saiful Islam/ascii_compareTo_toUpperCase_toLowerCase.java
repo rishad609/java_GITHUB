@@ -23,9 +23,5 @@ public class ascii_compareTo_toUpperCase_toLowerCase{
         String name = "Mr.Rishad";
         System.out.println(name.toUpperCase());
 
-
-
-
-
     }  
 }
