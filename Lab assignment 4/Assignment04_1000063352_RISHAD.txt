@@ -1,0 +1,134 @@
+//ANSWER OF 1
+
+import java.util.*;
+public class qn1{
+  public static void main(String[]args){
+  Scanner sc = new Scanner(System.in);
+  
+  System.out.println("Enter number of weeks");
+  int W =sc.nextInt();
+  
+  int STRL=0;
+
+  for(int i=1;i<=W;i++){ 
+       int n=i;
+      
+       //output: 1, 2, 3, 4, 5,....W
+       
+        int sum = n * (n + 1) / 2;
+        System.out.println(sum);
+       
+        STRL = ((-1)*sum)-sum;
+         
+  }
+System.out.println("STRL="+STRL);
+    
+  }}
+
+
+//Answer of 2
+
+
+import java.util.Scanner;
+
+public class HomeQ2 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of students to check: ");
+        int n = sc.nextInt();
+
+        String[] results = new String[n];
+        for (int i = 0; i < n; i++) {
+            System.out.print("Enter student ID: ");
+            int id = sc.nextInt();
+
+            int p = 1;
+            while (p < id) {
+                p *= 2;
+            }
+            results[i] = (id > 0 && p == id) ? "Lucky ID" : "Not Lucky";
+        }
+        for (int i = 0; i < n; i++) {
+            System.out.println(results[i]);
+        }
+}
+}
+
+//answer of 3
+
+import java.util.Scanner;
+
+public class HomeQ3 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of days: ");
+        int n = sc.nextInt();
+
+        double[] totals = new double[n];
+        for (int day = 0; day < n; day++) {
+            System.out.println("Enter sales for Day " + (day + 1) + ":");
+            double total = 0;
+            for (int p = 0; p < 3; p++) {
+                total += sc.nextDouble();
+            }
+
+            int rate = 0;
+            if (total >= 500) {
+                rate = 10;
+            } else if (total >= 200) {
+                rate = 5;
+            } else if (total >= 100) {
+                rate = 2;
+            }
+            totals[day] = total + total * rate / 100.0;
+        }
+        for (int day = 0; day < n; day++) {
+            System.out.println("Day " + (day + 1) + ": Total Sales with Tax: " + totals[day]);
+        }
+  }
+}
+
+
+//Answer of 4
+
+import java.util.Scanner;
+
+public class HomeQ4 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Number of Members: ");
+        int members = sc.nextInt();
+
+        double[] averages = new double[members];
+        for (int m = 0; m < members; m++) {
+            System.out.print("Exercises for Member-" + (m + 1) + ": ");
+            int n = sc.nextInt();
+            int count = Math.min(n, 3);   // a member can do at most 3 exercises
+
+            double rawSum = 0, total = 0;
+            boolean allBelow200 = true;
+            for (int e = 1; e <= count; e++) {
+                System.out.print("Exercise-" + e + ": ");
+                double cal = sc.nextDouble();
+                rawSum += cal;
+                double earned = cal;
+                if (cal > 350) {
+                    earned += cal * 0.5;      // 50% bonus
+                }
+                if (cal >= 200) {
+                    allBelow200 = false;
+                }
+                total += earned;
+            }
+            if (allBelow200) {
+                total -= total * 0.10;        // 10% penalty on everything
+            }
+            if (rawSum / count > 400) {
+                total += 50 * count;          // flat 50 per exercise
+            }
+            averages[m] = total / count;
+        }
+        for (int m = 0; m < members; m++) {
+            System.out.printf("Average calories earned per day for Member-%d: %.3f%n", m + 1, averages[m]);
+        } }
+}

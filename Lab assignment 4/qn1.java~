@@ -1,0 +1,7 @@
+import java.util.*;
+public class qn1{
+  public string void class main(String[]args){
+    Scanner sc= new Sacanner(System.in);
+    int W =sc.nextInt();
+    
+  }}

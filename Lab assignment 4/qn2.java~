@@ -1,0 +1,21 @@
+import java.util.*;
+public class qn2{
+  public static void main(String[]args){
+  Scanner sc =new Scanner(System.in);
+ 
+  System.out.println("Enter number of students to check");
+  int num = sc.nextInt();
+  
+  for(int i=1;i<=num;i++){
+    System.out.println("Enter student ID"+i); 
+    int ID=sc.nextInt();
+    for (int j=1;j<=i;j++){
+      
+      if(ID==(int)Math.pow(2,j)){
+      System.out.println("Luckey ID");
+      }
+    }
+    
+    
+    
+  }  }}

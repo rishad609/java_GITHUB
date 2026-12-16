@@ -1,0 +1,29 @@
+import java.util.Scanner;
+public class qn2{
+  public static void main(String[]args){
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Please Enter number of Herbs");
+    int H =sc.nextInt();
+    System.out.println("Please Enter number of Crystals");
+    int C= sc.nextInt();
+    
+    int potionByHerbs= H/3;
+    int potionByCrstals= C/2;
+    
+    int totalPotion= Math.min(potionByHerbs,potionByCrstals);
+    
+    for(int i=1; i<=totalPotion; i++){
+    
+    }
+    
+    
+   
+    
+    
+    
+    
+ 
+  
+  
+  
+  }}

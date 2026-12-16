@@ -1,0 +1,10 @@
+import java.util.*;
+public class m1{
+  public static void main(String[]args){
+  Scanner sc =new Scanner(System.in);
+for (int t = 1; t <= n; t++) {
+    int id = sc.nextInt();
+    int x = id;
+    while (x > 1 && x % 2 == 0) x /= 2;
+    System.out.println(x == 1 && id > 0 ? "Lucky ID" : "Not Lucky");
+}}}
