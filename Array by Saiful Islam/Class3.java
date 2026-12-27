@@ -16,5 +16,12 @@ Index of the elements: 1 and 4 */
 package Array by Saiful Islam;
 
 public class Class3 {
+    public static void main(String[]args){
+        
+
+
+
+
+    }
     
 }
