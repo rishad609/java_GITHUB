@@ -13,11 +13,45 @@ Index of the elements: 1 and 4 */
 
 
 
-package Array by Saiful Islam;
+
+
+import java.util.Scanner;
 
 public class Class3 {
     public static void main(String[]args){
-        
+    Scanner sc = new Scanner(System.in);
+
+int [] array = new int[];
+
+
+
+for (int i=0;i<array.length;i++){
+    array[i]=sc.nextInt();
+}
+
+
+
+System.out.println("Enter target value:");
+int taget = sc.nextInt();
+
+int counter =0;
+
+
+
+for(int i=0; i<array.length;i++){
+    for (int j=i+1;j<array.length;j++){
+
+        int sum = array[i]+array[j];
+        if(sum==target){
+            System.out.println("Elements need to be added"+array[i]+" "+array[j])
+            counter++;
+            break;
+        }
+    }
+    if(counter==1)(
+        break;
+    )
+}
 
 
 
