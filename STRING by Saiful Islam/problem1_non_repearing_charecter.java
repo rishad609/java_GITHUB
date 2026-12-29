@@ -1,10 +1,12 @@
    /* Finding Non-Repeating Character : Given a String containing lowercase nglish letters, the task is to find the first non-repeating character. If there 5 no such character, return '$'.  */
 import java.util.*;
-public class problem_non_repearing_charecter {
+public class problem1_non_repearing_charecter {
 public static void main(String[]args){
 
 Scanner sc = new Scanner(System.in);
 String input = sc.nextLine();
+
+
 char result = '$';
 
 
