@@ -1,3 +1,5 @@
+//Convert all lowercase charecter of a word to uppercase
+
 public class problem2 {
     public static void main (String[]args){
 
