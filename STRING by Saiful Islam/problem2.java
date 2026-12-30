@@ -16,6 +16,7 @@ for(int i=0; i<leng; i++){
         newWord=newWord+ch;
     }
     else if(i%2==0){
+        
 
     }
 
