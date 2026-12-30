@@ -12,29 +12,34 @@ for(int i=0; i<leng; i++){
 
     char ch =word.charAt(i);
 
-    if(ch==''){
+    if(ch==' '){
         newWord=newWord+ch;
     }
     else if(i%2==0){
-        
+
 
     }
 
     else{
 
         int convert =(int)ch;
+
         if (convert>=97&& convert<=122){
 
             int ascii = convert-32;
-            newWord=newWord+(char)ascii;
-        }
+            newWord=newWord+(char)ascii;}
+
+            else{
+                newWord=newWord+ch;
+            }
+        
 
 
     }
 
 }
 
-
+System.out.println(newWord);
 
 
 }
