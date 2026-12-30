@@ -8,7 +8,30 @@ String word="Rakibujjaman Rishad";
 int leng = word.length();
 String newWord="";
 
+for(int i=0; i<leng; i++){
 
+    char ch =word.charAt(i);
+
+    if(ch==''){
+        newWord=newWord+ch;
+    }
+    else if(i%2==0){
+
+    }
+
+    else{
+
+        int convert =(int)ch;
+        if (convert>=97&& convert<=122){
+
+            int ascii = convert-32;
+            newWord=newWord+(char)ascii;
+        }
+
+
+    }
+
+}
 
 
 
